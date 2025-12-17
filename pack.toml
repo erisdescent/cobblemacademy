@@ -1,0 +1,11 @@
+name = "Cobblemon Academy2"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "32d1013edfbb741460c48ce7ead68934a66040807b4fdbd9cfdd6a9a29626154"
+
+[versions]
+fabric = "0.17.2-1.21.1"
+minecraft = "1.21.1"
